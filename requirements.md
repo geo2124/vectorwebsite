@@ -2,28 +2,21 @@
 
 ## Goal and audience
 
-Create a modern, visually attractive, easy-to-access, mobile-first website demo to sell Vescio Vector, a SaaS product used by basketball academies for academy management, technical follow-up, and financial control. The experience is suitable for design and UI/UX review, not production operations.
+Create a modern, visually attractive, accessible, mobile-first website demo for Vescio Vector, a SaaS product used by basketball academies for academy management, technical follow-up, and financial control. The experience is for design and UI/UX review, not production operations.
 
 ## Public marketing experience (`/`)
 
-- Explain the system and its three core value areas: academy operations, technical/player follow-up, and financial control.
-- Use an inviting, conversion-oriented homepage with clear calls to schedule a product demo.
-- Present monthly and yearly package options and support switching between billing cadences.
-- Include visual product previews, social-proof-style content, and clear FAQ information without inventing validated customer claims.
-- Make the layout responsive and easy to use on mobile, with accessible navigation, semantic controls, keyboard focus, and readable contrast.
-- Provide an in-page demo-booking design. A form may show a client-side success state, but it must not send or persist data.
-- Replace the dated beige-led visual treatment with a fresher, high-energy modern system: bright white/light surfaces, deep ink contrast, signature Vector Teal, and restrained vivid court-inspired accents.
-- Use the supplied Vescio Vector runner mark from the reference image as part of the site branding.
+- Explain the system's three core value areas: academy operations, player development, and financial control.
+- Provide a conversion-oriented homepage with clear product-demo calls to action, a two-cadence illustrative pricing view, product previews, FAQ content, and no invented customer claims.
+- Preserve the mobile menu, accessible focus behavior, pricing switch, FAQ disclosures, and in-page demo-request flow.
+- Replace the basic light/beige marketing aesthetic with a premium, product-led look consistent with the supplied Vescio application screenshot: deep ink/slate surfaces, high-contrast typography, luminous Vector Teal details, compact mono labels, fine interface textures, and polished layered data panels.
+- Use the supplied Vescio Vector runner mark as part of site branding.
+- Keep content responsive, legible, and keyboard accessible. Demo form submission stays client-side only and must not send or persist user information.
 
-## SaaS control center (`/control-center`)
+## SaaS control-center preview (`/control-center`)
 
-- Provide a separate visual-only preview of a SaaS operator console, showing plausible CRM and SaaS oversight screens (e.g. academy accounts, subscriptions, lead pipeline, platform activity, and overview metrics).
-- Make it clear that this view is a design demo and uses sample data; no real CRM, user management, analytics, invoicing, or administrative operation is implemented.
-- Use responsive layouts, including a mobile-friendly navigation pattern and sensible handling of wide tabular content.
-- Keep its visual system aligned with the refreshed brand while preserving the distinct, information-dense operator-console layout.
+Provide the separate visual-only operator-console preview with sample CRM, academy, subscription, revenue, and activity content. Keep the sample-data/design-preview limitations explicit, the navigation and search interactions, responsive mobile sidebar, and horizontally scrollable tables. Bring its visual treatment in line with the real dark Vescio app: slate panels, clear borders and chart accents, readable data labels, and selective teal emphasis. No live CRM, customer records, billing, authentication, or administrative actions are in scope.
 
 ## Scope and limitations
 
-- This request is design/UI/UX only; do not build production authentication, database persistence, payment processing, email, scheduling integrations, or fully functional SaaS backend features.
-- Prices, package contents, operator metrics, people, and academy names shown are illustrative demo content and should be identified or worded as indicative where appropriate.
-- Keep the supplied reference's Vector Teal and basketball identity; do not retain beige as the dominant page color.
+The request remains design/UI only; do not add production authentication, persistence, payment processing, email, booking integrations, or SaaS administration. Displayed prices, package features, names, metrics, and activity are illustrative. Retain the supplied teal basketball identity and extracted runner mark; avoid beige-led or generic light-template styling.

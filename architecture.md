@@ -8,32 +8,32 @@ A lightweight static Node-served web demo with two first-class routes: `/` for t
 
 ### Design movement
 
-**Court-side SaaS editorial**: premium sports-performance software meets a confident modern operations console. The public website balances energetic photography, warm ivory space, and deep charcoal product surfaces; the control center uses a compact dark navigation rail and calm data panels. Teal remains the recognizable Vescio signature, lifted from the supplied login screenshot.
+**Vector Court Editorial**: a fresh, high-contrast sports SaaS identity that combines crisp contemporary editorial layouts, kinetic basketball energy, and polished product UI. It carries forward the supplied runner mark and recognizable Vector Teal while moving away from beige surfaces.
 
 ### Core principles
 
-- Make the value legible at a glance: one academy platform, three connected disciplines—operations, player development, and finances.
-- Give each audience an obvious next step with generous, thumb-friendly calls to action.
-- Show the product through plausible interface previews rather than abstract promises.
-- Use hierarchy, contrast, and restrained motion to keep dense SaaS information calm and accessible.
+- Make the platform's three connected disciplines immediately legible: academy operations, player development, and finances.
+- Pair energetic brand expression with calm, credible product previews and direct, human calls to action.
+- Keep every surface bright and breathable unless a dark section is used deliberately to create contrast and focus.
+- Maintain clear hierarchy, accessible contrast, responsive layouts, and low-friction interactions.
 
 ### Color philosophy
 
-Deep ink `#0B171B` and blue-charcoal `#122328` echo the reference login screen and give product views a secure, focused feel. Bright teal `#29C7B6` is the ownable action color, signaling momentum and clarity. Warm off-white `#F5F5F0` softens the sales narrative, with soft gray-green surfaces and lime accents reserved for positive progress indicators.
+Clean white and cool, pale mint replace beige as the dominant canvas. Deep ink creates confident contrast; Vector Teal (`#11B6AA` / `#29C7B6`) remains the ownable action and momentum color, supported by focused citron and vivid blue accents inspired by court energy. Dark surfaces are used selectively for product proof, not as the default background. Keep text readable and accent color use disciplined.
 
 ### Layout paradigm
 
-An editorial split hero with asymmetrical media/product layers; a full-bleed dark product proof band; then open, alternating feature and pricing sections. The operator view is a persistent side rail plus a flexible content canvas. Mobile transitions to a compact top bar, stacked content, and horizontally scrollable data tables with clear focus states.
+An editorial split hero with an asymmetric photography/product composition; a concise high-energy proof ribbon; open feature panels and a contrasting product-story band; then clean pricing and FAQ sections. Use bolder spacing, larger typographic statements, crisp borders, soft color fields, and selective overlap instead of beige cards. The operator view retains its persistent rail plus flexible data canvas while adopting brighter surfaces and stronger teal-coded hierarchy. Mobile stacks content naturally and keeps data tables horizontally scrollable.
 
 ### Signature elements
 
-- A compact “VV” vector mark built from two forward-leaning strokes inside a rounded square.
-- Teal trajectory lines and court-mark arcs used sparingly as progress and section motifs.
-- Floating, layered product-preview cards with clear labels and believable sample metrics.
+- The supplied Vescio Vector runner mark extracted from the reference image, shown alongside a refined VESCIO / VECTOR wordmark.
+- Teal trajectory lines, runner/court-inspired arcs, and restrained vivid accents used sparingly.
+- Floating, layered product-preview cards with clearly labeled illustrative metrics.
 
 ### Interaction philosophy
 
-Direct and forgiving: visible focus rings, strong labels, minimum 44px tap targets, explicit close controls, and clear confirmation after demo-request form submission. Controls do not imply real account or billing actions. Use a lightweight pricing-period switch, FAQ disclosure, mobile menu, modal, and admin sidebar tab states.
+Direct and forgiving: visible focus rings, strong labels, minimum 44px tap targets, explicit close controls, and clear confirmation after demo-request form submission. Controls do not imply real account or billing actions. Preserve the lightweight pricing-period switch, FAQ disclosure, mobile menu, modal, and admin sidebar tab states.
 
 ### Animation
 
@@ -56,8 +56,8 @@ Confident and coach-aware; specific rather than overpromising. Headlines connect
 
 ### Wordmark & logo
 
-Use a custom typographic “VESCIO VECTOR” wordmark and a separate compact VV mark formed from intersecting forward-motion strokes; avoid a default login-style app badge as the main brand presentation.
+Use the runner mark from the user's supplied sub-logo sheet beside a custom VESCIO / VECTOR wordmark. Preserve the mark's bright teal strokes and white runner dot; display it over a deep ink-green ground where needed for contrast. Do not replace it with generic iconography.
 
 ### Signature brand color
 
-Vector Teal — `#29C7B6`.
+Vector Teal — `#11B6AA`, paired with the established brighter reference teal `#29C7B6` for energetic highlights.
